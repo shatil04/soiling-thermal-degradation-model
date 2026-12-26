@@ -1,0 +1,52 @@
+====================================================================================
+U DECOMPOSITION: outdoor vs indoor
+====================================================================================
+  module 45 C, ambient 30 C, outdoor sky 10 C
+
+  radiative h, outdoor (sky 20 K below ambient) :   5.50 W/m2K
+  radiative h, indoor  (walls at ambient)       :   6.06 W/m2K
+  natural convection, both faces                :   5.59 W/m2K
+
+condition                            h_conv    h_rad   U total   dT factor
+INDOOR, still air, walls at ambient     5.59     6.06     11.64        1.00
+outdoor, 0.5 m/s                       9.01     5.50     14.51        0.80
+outdoor, 1.0 m/s                      12.43     5.50     17.93        0.65
+outdoor, 2.0 m/s                      19.27     5.50     24.77        0.47
+outdoor, 4.0 m/s                      32.95     5.50     38.45        0.30
+outdoor, 6.0 m/s                      46.63     5.50     52.13        0.22
+
+  Indoor U = 11.6 W/m2K vs outdoor at 2 m/s = 24.8 W/m2K
+  -> a dT measured indoors must be multiplied by 0.47 for a 2 m/s plant.
+  Two effects compound: no wind (h_conv) AND no cold sky (h_rad).
+
+====================================================================================
+ANCHOR TEST — can the corrected model reproduce Chiteka & Enweremadu 2026?
+====================================================================================
+  reported: dT = 4.52 K at 14.1% optical loss, indoor, dust 67.8% graphitic carbon
+    a_dust/SL = 0.90 -> model dT indoors =  2.54 K
+    a_dust/SL = 0.95 -> model dT indoors =  3.15 K
+    a_dust/SL = 0.98 -> model dT indoors =  3.51 K
+
+  absorptance required to reproduce 4.52 K exactly: a = 1.06
+  (physically admissible only if a <= 1.0)
+
+  With a = 0.98 (near-black soot) the model gives 3.51 K indoors
+  vs 4.52 K measured -> residual factor 1.29x
+  Same deposit OUTDOORS at 2 m/s: 1.65 K
+
+====================================================================================
+SECONDARY CHECK — how much of the bias is spectral?
+====================================================================================
+  convertible by c-Si (<1100 nm)                 AM1.5G  80.4%   halogen 3000 K  36.0%
+  seen by a thermopile pyranometer (<2800 nm)    AM1.5G  99.2%   halogen 3000 K  92.2%
+
+  usable-fraction ratio halogen/solar = 0.45
+  -> under halogen the effective eta falls by about this factor, which
+     RAISES the break-even absorptance and makes soiling LESS likely to
+     heat. The spectral effect therefore works AGAINST the observed
+     inflation; it cannot explain it. The missing cold sky can.
+
+  Cross-check against Shaik et al.'s own data:
+    clean-panel efficiency under their halogen rig = 4.50%
+    rated efficiency of a 40 W panel of that area  = 13.68%
+    ratio = 0.33  (predicted 0.45) — consistent

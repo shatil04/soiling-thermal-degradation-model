@@ -1,0 +1,13 @@
+baseline penalty: 0.0042 % (10 m wind), 0.0087 % (3 m wind)
+parameter                        10 m: min      max    3 m: min      max
+deposit absorptance                 0.0000   0.0198      0.0000   0.0160
+electricity price                   0.0000   0.0169      0.0000   0.0340
+baseline degradation                0.0000   0.0137      0.0000   0.0136
+still-air heat loss $U_0$           0.0000   0.0119      0.0000   0.0120
+wind coefficient $U_1$              0.0000   0.0118      0.0000   0.0116
+discount rate                       0.0000   0.0104      0.0000   0.0120
+activation energy                   0.0015   0.0070      0.0059   0.0116
+soiled emissivity                   0.0023   0.0066      0.0065   0.0114
+cleaning cost                       0.0000   0.0042      0.0000   0.0087
+price escalation                    0.0000   0.0042      0.0000   0.0087
+soiling rate                        0.0000   0.0042      0.0000   0.0087

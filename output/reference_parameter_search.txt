@@ -1,0 +1,48 @@
+Riyadh, 10 m wind
+  corners, largest loss              loss 3.062 USD/kW  NPV 3013  penalty 0.1017 %  21>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.672 USD/kW  NPV 71  penalty 0.9411 %  38>36 d  Ea=1.1 U0=15 U1=4 eps_h=0.75 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1844; penalty median 0.0000, 95th 0.0173, 99th 0.0379, max 0.1130 %; loss max 0.482 USD/kW
+  after optimiser, largest loss      loss 3.062 USD/kW  NPV 3013  penalty 0.1017 %  21>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.672 USD/kW  NPV 71  penalty 0.9411 %  38>36 d  Ea=1.1 U0=15 U1=4 eps_h=0.75 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+Riyadh, 3 m wind
+  corners, largest loss              loss 3.331 USD/kW  NPV 2970  penalty 0.1122 %  21>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.965 USD/kW  NPV 97  penalty 0.9985 %  38>36 d  Ea=1.1 U0=15 U1=9 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1838; penalty median 0.0000, 95th 0.0189, 99th 0.0460, max 0.1754 %; loss max 0.564 USD/kW
+  after optimiser, largest loss      loss 3.331 USD/kW  NPV 2970  penalty 0.1122 %  21>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.965 USD/kW  NPV 97  penalty 0.9985 %  38>36 d  Ea=1.1 U0=15 U1=9 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+Jodhpur, 10 m wind
+  corners, largest loss              loss 3.857 USD/kW  NPV 2663  penalty 0.1448 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.503 USD/kW  NPV 73  penalty 0.6866 %  40>42 d  Ea=1.1 U0=15 U1=9 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1756; penalty median 0.0000, 95th 0.0208, 99th 0.0471, max 0.2052 %; loss max 0.887 USD/kW
+  after optimiser, largest loss      loss 3.857 USD/kW  NPV 2663  penalty 0.1448 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.503 USD/kW  NPV 73  penalty 0.6866 %  40>42 d  Ea=1.1 U0=15 U1=9 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+Jodhpur, 3 m wind
+  corners, largest loss              loss 4.085 USD/kW  NPV 2629  penalty 0.1554 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.708 USD/kW  NPV 274  penalty 0.2584 %  17>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=0.25 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1749; penalty median 0.0000, 95th 0.0224, 99th 0.0517, max 0.2176 %; loss max 0.508 USD/kW
+  after optimiser, largest loss      loss 4.085 USD/kW  NPV 2629  penalty 0.1554 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.516 USD/kW  NPV 73  penalty 0.7061 %  34>32 d  Ea=1.048 U0=16.89 U1=4.823 eps_h=0.5517 a=0.9534 rate=0.006823 Rbase=0.007696 disc=0.09802 cclean=1.371 price=0.04873 esc=0.03964
+Seville, 10 m wind
+  corners, largest loss              loss 4.378 USD/kW  NPV 2589  penalty 0.1691 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.258 USD/kW  NPV 72  penalty 0.3593 %  39>38 d  Ea=1.1 U0=15 U1=9 eps_h=0.75 a=0.98 rate=0.008 Rbase=0.003 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1736; penalty median 0.0000, 95th 0.0262, 99th 0.0649, max 0.2291 %; loss max 0.658 USD/kW
+  after optimiser, largest loss      loss 4.378 USD/kW  NPV 2589  penalty 0.1691 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.643 USD/kW  NPV 84  penalty 0.7653 %  36>34 d  Ea=0.9879 U0=16.35 U1=7.126 eps_h=0.6739 a=0.9656 rate=0.00721 Rbase=0.007909 disc=0.04887 cclean=1.178 price=0.03728 esc=0.02845
+Seville, 3 m wind
+  corners, largest loss              loss 4.588 USD/kW  NPV 2558  penalty 0.1793 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 1.065 USD/kW  NPV 258  penalty 0.4131 %  17>19 d  Ea=1.1 U0=15 U1=4 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=0.25 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1731; penalty median 0.0000, 95th 0.0283, 99th 0.0674, max 0.2443 %; loss max 0.798 USD/kW
+  after optimiser, largest loss      loss 4.588 USD/kW  NPV 2558  penalty 0.1793 %  22>20 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.837 USD/kW  NPV 72  penalty 1.1605 %  41>38 d  Ea=1.094 U0=17.79 U1=4.847 eps_h=0.564 a=0.9722 rate=0.006507 Rbase=0.007892 disc=0.04312 cclean=1.394 price=0.03384 esc=0.03526
+Dhaka, 10 m wind
+  corners, largest loss              loss 2.465 USD/kW  NPV 1931  penalty 0.1276 %  24>22 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.631 USD/kW  NPV 70  penalty 0.8991 %  18>20 d  Ea=1.1 U0=15 U1=9 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=0.25 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1486; penalty median 0.0000, 95th 0.0268, 99th 0.0564, max 0.2390 %; loss max 0.689 USD/kW
+  after optimiser, largest loss      loss 2.465 USD/kW  NPV 1931  penalty 0.1276 %  24>22 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.631 USD/kW  NPV 70  penalty 0.8991 %  18>20 d  Ea=1.1 U0=15 U1=9 eps_h=0.75 a=0.1 rate=0.008 Rbase=0.008 disc=0.04 cclean=0.25 price=0.03 esc=0.04
+Dhaka, 3 m wind
+  corners, largest loss              loss 2.673 USD/kW  NPV 1909  penalty 0.1400 %  24>22 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  corners, largest penalty           loss 0.372 USD/kW  NPV 73  penalty 0.5098 %  175>161 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.0005 Rbase=0.008 disc=0.04 cclean=1.5 price=0.03 esc=0.04
+  random sample: n = 2048, viable 1477; penalty median 0.0000, 95th 0.0316, 99th 0.0656, max 0.1453 %; loss max 0.789 USD/kW
+  after optimiser, largest loss      loss 2.673 USD/kW  NPV 1909  penalty 0.1400 %  24>22 d  Ea=1.1 U0=15 U1=4 eps_h=0.55 a=0.98 rate=0.008 Rbase=0.008 disc=0.04 cclean=1.5 price=0.1 esc=0.04
+  after optimiser, largest pen       loss 0.953 USD/kW  NPV 103  penalty 0.9264 %  38>35 d  Ea=1.052 U0=15.03 U1=7.189 eps_h=0.553 a=0.9785 rate=0.007363 Rbase=0.007491 disc=0.0451 cclean=1.4 price=0.04248 esc=0.03692

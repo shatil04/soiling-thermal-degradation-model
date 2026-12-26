@@ -1,0 +1,33 @@
+==============================================================================
+Part 1 - modelled temperature rise, Cairo site wind 4.02 m/s, U = 52.5 W/m2K
+==============================================================================
+  g/m2  opt.loss    a=0.50    a=0.60    a=0.70    a=0.95
+     6        6%    -0.12K    -0.02K    +0.09K    +0.34K
+    12       20%    -0.40K    -0.05K    +0.29K    +1.15K
+    18       33%    -0.66K    -0.09K    +0.48K    +1.89K
+    24       45%    -0.89K    -0.12K    +0.65K    +2.58K
+
+Reported back-surface rise: 2-6 K.
+At the absorptance inferred for arid dust (0.5-0.7) the model predicts
+essentially no rise; the reported range is reached only at a = 0.95.
+
+==============================================================================
+Part 2 - infrared emissivity artefact (camera setting 0.95, true module 55 C)
+==============================================================================
+Tilted module, 30 deg: sky view factor 0.933, effective surround 11.9 C
+ opt.loss  eps_true  surround=amb   tilted  rel. to clean
+       0%     0.890         -1.4K    -2.3K          +0.0K
+      20%     0.840         -2.6K    -4.2K          -1.9K
+      33%     0.807         -3.4K    -5.4K          -3.2K
+      45%     0.777         -4.1K    -6.6K          -4.4K
+
+Tilt sensitivity of the heaviest-loading error (45 % optical loss):
+  tilt  0 deg: -6.9 K
+  tilt 10 deg: -6.8 K
+  tilt 20 deg: -6.7 K
+  tilt 30 deg: -6.6 K
+  tilt 37 deg: -6.5 K
+
+The soiled-versus-clean comparison reports the relative error, which at
+45 % optical loss accounts for roughly half to two-thirds of the 6-8 K
+front-surface deficit reported by the source study, not all of it.

@@ -1,0 +1,57 @@
+========================================================================================
+OPTICAL LOSS vs AREAL LOADING  —  Shaik et al. 2023, Table 4, 0 deg tilt
+========================================================================================
+Deposit                34       68      103      137      171     slope   text@50g   calc@50g
+  (g/m2) ->                                                  
+Black soil           12.6     25.0     34.1     45.3     54.3    0.3284      54.20      54.29
+Red soil             16.7     30.9     38.3     51.1     59.2    0.3690      55.74      59.23
+Desert soil          20.6     29.9     44.5     47.8     56.7    0.3662      57.00      56.74
+Alluvial soil         6.0      6.0      9.7     15.4     15.8    0.0998      55.49      15.82  <-- MISMATCH
+Coal dust             3.9      5.6      8.8     12.5     13.0    0.0834      10.47      13.01
+Laterite soil        12.1     27.4     53.3     53.3     56.7    0.3849      55.49      56.74
+Bird droppings       30.6     47.5     65.4     71.5     87.2    0.5553      86.53      87.21
+
+slope = %% optical loss per g/m2 (linear fit through origin)
+
+========================================================================================
+INTERNAL INCONSISTENCIES FOUND IN THE PAPER
+========================================================================================
+  Alluvial soil: running text states 55.49% loss at 50 g, but Table 4 Pmax gives 15.82%
+
+  Also note: Alluvial soil Pmax is IDENTICAL at 10 g and 20 g (4.649288 W) at 0 deg,
+  and identical at 10/20/30 g (3.486063 W) at 12.91 deg — duplicated table entries.
+  Laterite soil Pmax is identical at 30 g and 40 g (2.309110 W) at 0 deg.
+
+========================================================================================
+RANKING BY OPTICAL AGGRESSIVENESS (loss per g/m2) vs APPEARANCE
+========================================================================================
+   0.5553 %/(g/m2)  Bird droppings   white/cream    -> very low (reflective)
+   0.3849 %/(g/m2)  Laterite soil    rusty yellow    -> moderate
+   0.3690 %/(g/m2)  Red soil         red iron-oxide     -> moderate-high
+   0.3662 %/(g/m2)  Desert soil      light tan/yellow -> low (reflective)
+   0.3284 %/(g/m2)  Black soil       dark olive/black  -> high absorptance
+   0.0998 %/(g/m2)  Alluvial soil    light brown     -> low-moderate
+   0.0834 %/(g/m2)  Coal dust        black              -> very high
+
+========================================================================================
+CONVERSION FROM LOADING TO DAILY OPTICAL-LOSS RATE
+========================================================================================
+The model parameterises soiling as a daily optical-loss rate.
+Shaik et al. (2023) give loss against loading, so a deposition rate (g/m2/day) is
+needed to convert. Typical arid-site deposition ~0.2-1.0 g/m2/day:
+  Black soil       at 0.2 g/m2/day -> 0.00066 /day optical loss (0.066 %/day)
+  Black soil       at 0.5 g/m2/day -> 0.00164 /day optical loss (0.164 %/day)
+  Black soil       at 1.0 g/m2/day -> 0.00328 /day optical loss (0.328 %/day)
+
+  Desert soil      at 0.2 g/m2/day -> 0.00073 /day optical loss (0.073 %/day)
+  Desert soil      at 0.5 g/m2/day -> 0.00183 /day optical loss (0.183 %/day)
+  Desert soil      at 1.0 g/m2/day -> 0.00366 /day optical loss (0.366 %/day)
+
+  Coal dust        at 0.2 g/m2/day -> 0.00017 /day optical loss (0.017 %/day)
+  Coal dust        at 0.5 g/m2/day -> 0.00042 /day optical loss (0.042 %/day)
+  Coal dust        at 1.0 g/m2/day -> 0.00083 /day optical loss (0.083 %/day)
+
+  Bird droppings   at 0.2 g/m2/day -> 0.00111 /day optical loss (0.111 %/day)
+  Bird droppings   at 0.5 g/m2/day -> 0.00278 /day optical loss (0.278 %/day)
+  Bird droppings   at 1.0 g/m2/day -> 0.00555 /day optical loss (0.555 %/day)
+

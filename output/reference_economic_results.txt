@@ -1,0 +1,199 @@
+
+============================================================================================
+1. OPTIMAL INTERVALS AND PENALTIES
+============================================================================================
+-- 10 m wind (factor 1.000)
+Riyadh                     opt  26 d  blind  25 d  band 24-27  NPV    622.1  loss 0.0262 USD/kW  penalty 0.0042 %
+   a = 0.95                opt  25 d  blind  25 d  band 23-26  NPV    614.4  loss 0.0000 USD/kW  penalty 0.0000 %
+Jodhpur                    opt  36 d  blind  35 d  band 33-39  NPV    543.3  loss 0.0464 USD/kW  penalty 0.0085 %
+   a = 0.95                opt  34 d  blind  35 d  band 32-37  NPV    536.9  loss 0.0221 USD/kW  penalty 0.0041 %
+Dhaka                      opt  46 d  blind  46 d  band 43-49  NPV    289.7  loss 0.0000 USD/kW  penalty 0.0000 %
+   a = 0.95                opt  45 d  blind  45 d  band 42-48  NPV    287.3  loss 0.0000 USD/kW  penalty 0.0000 %
+Seville                    opt  65 d  blind  63 d  band 57-73  NPV    581.2  loss 0.0210 USD/kW  penalty 0.0036 %
+   a = 0.95                opt  61 d  blind  62 d  band 54-68  NPV    576.5  loss 0.0167 USD/kW  penalty 0.0029 %
+-- 3 m wind (factor 0.793)
+Riyadh                     opt  26 d  blind  25 d  band 24-27  NPV    614.7  loss 0.0536 USD/kW  penalty 0.0087 %
+   a = 0.95                opt  25 d  blind  25 d  band 23-26  NPV    606.3  loss 0.0000 USD/kW  penalty 0.0000 %
+Jodhpur                    opt  36 d  blind  36 d  band 33-39  NPV    537.2  loss 0.0000 USD/kW  penalty 0.0000 %
+   a = 0.95                opt  34 d  blind  35 d  band 32-37  NPV    530.4  loss 0.0223 USD/kW  penalty 0.0042 %
+Dhaka                      opt  46 d  blind  46 d  band 43-49  NPV    285.9  loss 0.0000 USD/kW  penalty 0.0000 %
+   a = 0.95                opt  45 d  blind  46 d  band 42-48  NPV    283.2  loss 0.0376 USD/kW  penalty 0.0133 %
+Seville                    opt  65 d  blind  64 d  band 58-73  NPV    575.6  loss 0.0058 USD/kW  penalty 0.0010 %
+   a = 0.95                opt  61 d  blind  62 d  band 54-68  NPV    570.6  loss 0.0168 USD/kW  penalty 0.0029 %
+
+============================================================================================
+2. OPERATOR MAP, RIYADH - penalty (%) and loss (USD/kW)
+============================================================================================
+-- 10 m wind
+0.05 %/d    0.0022   0.0015   0.0000   0.0000   0.0005   0.0014   |  -2  -2  +0  +0  +1  +1
+0.10 %/d    0.0054   0.0012   0.0000   0.0000   0.0001   0.0020   |  -2  -1  +0  +0  +1  +1
+0.20 %/d    0.0096   0.0026   0.0000   0.0000   0.0051   0.0000   |  -1  -1  +0  +0  +1  +0
+0.40 %/d    0.0087   0.0000   0.0000   0.0000   0.0096   0.0000   |  -1  +0  +0  +0  +1  +0
+0.80 %/d    0.0077   0.0000   0.0000   0.0000   0.0000   0.0061   |  -1  +0  +0  +0  +0  +1
+   max 0.0096 %, 0.0656 USD/kW
+-- 3 m wind
+0.05 %/d    0.0036   0.0006   0.0000   0.0004   0.0004   0.0014   |  -2  -1  -1  +1  +1  +1
+0.10 %/d    0.0021   0.0022   0.0000   0.0000   0.0000   0.0020   |  -1  -1  +0  +0  +0  +1
+0.20 %/d    0.0007   0.0048   0.0000   0.0000   0.0048   0.0000   |  -1  -1  +0  +0  +1  +0
+0.40 %/d    0.0146   0.0000   0.0000   0.0000   0.0090   0.0000   |  -1  +0  +0  +0  +1  +0
+0.80 %/d    0.0201   0.0000   0.0000   0.0000   0.0000   0.0058   |  -1  +0  +0  +0  +0  +1
+   max 0.0201 %, 0.1131 USD/kW
+
+============================================================================================
+3. ONE-AT-A-TIME SENSITIVITY - penalty (%) at low / high end; largest over 9 points
+============================================================================================
+-- Riyadh, 10 m wind, baseline 0.0042
+   Ea         0.0015   0.0070   min 0.0015  max 0.0070
+   Rbase      0.0000   0.0000   min 0.0000  max 0.0137
+   U0         0.0000   0.0000   min 0.0000  max 0.0119
+   U1         0.0000   0.0000   min 0.0000  max 0.0118
+   eps_h      0.0023   0.0066   min 0.0023  max 0.0066
+   disc       0.0000   0.0000   min 0.0000  max 0.0104
+   cclean     0.0000   0.0000   min 0.0000  max 0.0019
+   price      0.0169   0.0000   min 0.0000  max 0.0169
+   esc        0.0000   0.0000   min 0.0000  max 0.0042
+   a          0.0000   0.0000   min 0.0000  max 0.0198
+   rate       0.0006   0.0000   min 0.0000  max 0.0006
+-- Riyadh, 3 m wind, baseline 0.0087
+   Ea         0.0059   0.0116   min 0.0059  max 0.0116
+   Rbase      0.0000   0.0000   min 0.0000  max 0.0136
+   U0         0.0000   0.0033   min 0.0000  max 0.0120
+   U1         0.0000   0.0034   min 0.0000  max 0.0116
+   eps_h      0.0065   0.0114   min 0.0065  max 0.0114
+   disc       0.0000   0.0000   min 0.0000  max 0.0120
+   cclean     0.0000   0.0000   min 0.0000  max 0.0069
+   price      0.0340   0.0000   min 0.0000  max 0.0340
+   esc        0.0000   0.0000   min 0.0000  max 0.0087
+   a          0.0000   0.0000   min 0.0000  max 0.0160
+   rate       0.0010   0.0000   min 0.0000  max 0.0010
+-- Dhaka, 10 m wind, baseline 0.0000
+   Ea         0.0000   0.0000   min 0.0000  max 0.0000
+   Rbase      0.0000   0.0000   min 0.0000  max 0.0006
+   U0         0.0000   0.0000   min 0.0000  max 0.0000
+   U1         0.0000   0.0000   min 0.0000  max 0.0000
+   eps_h      0.0000   0.0000   min 0.0000  max 0.0000
+   disc       0.0000   0.0000   min 0.0000  max 0.0000
+   cclean     0.0000   0.0000   min 0.0000  max 0.0000
+   price      0.0000   0.0000   min 0.0000  max 0.0000
+   esc        0.0000   0.0000   min 0.0000  max 0.0000
+   a          0.0056   0.0000   min 0.0000  max 0.0086
+   rate       0.0000   0.0000   min 0.0000  max 0.0000
+-- Dhaka, 3 m wind, baseline 0.0000
+   Ea         0.0000   0.0000   min 0.0000  max 0.0000
+   Rbase      0.0000   0.0018   min 0.0000  max 0.0018
+   U0         0.0000   0.0000   min 0.0000  max 0.0000
+   U1         0.0000   0.0000   min 0.0000  max 0.0000
+   eps_h      0.0000   0.0000   min 0.0000  max 0.0000
+   disc       0.0006   0.0000   min 0.0000  max 0.0006
+   cclean     0.0000   0.0000   min 0.0000  max 0.0014
+   price      0.0000   0.0000   min 0.0000  max 0.0002
+   esc        0.0000   0.0000   min 0.0000  max 0.0000
+   a          0.0085   0.0000   min 0.0000  max 0.0109
+   rate       0.0000   0.0000   min 0.0000  max 0.0000
+
+============================================================================================
+4. ADVERSE COMBINATION UNDER ALTERNATIVE MODEL CHOICES (penalty %, all sites)
+============================================================================================
+baseline                    site case   0.0042 (25>26)  0.0085 (35>36)  0.0000 (46>46)  0.0036 (63>65)
+baseline                    adverse     0.0000 (8>8)  0.0521 (9>8)  0.0704 (10>9)  0.0609 (9>8)
+3 m wind                    site case   0.0087 (25>26)  0.0000 (36>36)  0.0000 (46>46)  0.0010 (64>65)
+3 m wind                    adverse     0.0000 (8>8)  0.0562 (9>8)  0.0752 (10>9)  0.0647 (9>8)
+all-hours AF weighting      site case   0.0009 (25>26)  0.0057 (35>36)  0.0000 (46>46)  0.0025 (63>64)
+all-hours AF weighting      adverse     0.0000 (8>8)  0.0418 (9>8)  0.0576 (10>9)  0.0547 (9>8)
+saturating emissivity k=1   site case   0.0017 (25>26)  0.0068 (35>36)  0.0000 (46>46)  0.0027 (63>64)
+saturating emissivity k=1   adverse     0.0000 (8>8)  0.0730 (9>8)  0.0940 (10>9)  0.0858 (9>8)
+saturating emissivity k=4   site case   0.0000 (25>25)  0.0006 (35>36)  0.0047 (46>45)  0.0000 (63>64)
+saturating emissivity k=4   adverse     0.0275 (8>7)  0.1561 (9>8)  0.2083 (10>8)  0.1879 (9>7)
+longwave over U - 5.5       site case   0.0034 (25>26)  0.0080 (35>36)  0.0000 (46>46)  0.0031 (63>65)
+longwave over U - 5.5       adverse     0.0000 (8>8)  0.0667 (9>8)  0.0884 (10>9)  0.0800 (9>8)
+3 m, k=4, U - 5.5           site case   0.0000 (25>25)  0.0000 (35>35)  0.0080 (46>45)  0.0000 (63>63)
+3 m, k=4, U - 5.5           adverse     0.0984 (8>7)  0.2956 (9>7)  0.4002 (10>8)  0.3875 (9>7)
+no emissivity change        site case   0.0096 (25>26)  0.0000 (36>36)  0.0000 (46>46)  0.0015 (64>65)
+no emissivity change        adverse     0.0570 (9>8)  0.0130 (9>8)  0.0258 (10>9)  0.0147 (9>8)
+
+============================================================================================
+5. LONGWAVE CHANNEL AT 20 % AND 45 % OPTICAL LOSS
+============================================================================================
+Riyadh  10 m wind  U_sun 52.0 | SL 0.20: sun 0.203 self-consistent 0.205 U-5.5 0.232 night 0.117 | k=1 0.291 | k=2 0.387 | k=4 0.569 | SL 0.45: sun 0.457 self-consistent 0.465 U-5.5 0.523 night 0.263 | k=1 0.582 | k=2 0.696 | k=4 0.863 | dT(a=.95,20%) 1.034
+Riyadh  3 m wind   U_sun 46.4 | SL 0.20: sun 0.232 self-consistent 0.235 U-5.5 0.269 night 0.129 | k=1 0.333 | k=2 0.443 | k=4 0.652 | SL 0.45: sun 0.523 self-consistent 0.534 U-5.5 0.605 night 0.290 | k=1 0.666 | k=2 0.798 | k=4 0.988 | dT(a=.95,20%) 1.149
+Jodhpur 10 m wind  U_sun 46.7 | SL 0.20: sun 0.222 self-consistent 0.224 U-5.5 0.258 night 0.120 | k=1 0.319 | k=2 0.424 | k=4 0.624 | SL 0.45: sun 0.501 self-consistent 0.511 U-5.5 0.581 night 0.270 | k=1 0.638 | k=2 0.763 | k=4 0.946 | dT(a=.95,20%) 1.076
+Jodhpur 3 m wind   U_sun 42.2 | SL 0.20: sun 0.250 self-consistent 0.253 U-5.5 0.294 night 0.132 | k=1 0.359 | k=2 0.478 | k=4 0.703 | SL 0.45: sun 0.564 self-consistent 0.576 U-5.5 0.661 night 0.296 | k=1 0.718 | k=2 0.860 | k=4 1.065 | dT(a=.95,20%) 1.180
+Dhaka   10 m wind  U_sun 40.0 | SL 0.20: sun 0.247 self-consistent 0.250 U-5.5 0.292 night 0.140 | k=1 0.354 | k=2 0.471 | k=4 0.693 | SL 0.45: sun 0.556 self-consistent 0.568 U-5.5 0.657 night 0.314 | k=1 0.708 | k=2 0.848 | k=4 1.051 | dT(a=.95,20%) 1.089
+Dhaka   3 m wind   U_sun 36.9 | SL 0.20: sun 0.271 self-consistent 0.274 U-5.5 0.324 night 0.150 | k=1 0.389 | k=2 0.518 | k=4 0.761 | SL 0.45: sun 0.611 self-consistent 0.625 U-5.5 0.729 night 0.337 | k=1 0.778 | k=2 0.932 | k=4 1.154 | dT(a=.95,20%) 1.172
+Seville 10 m wind  U_sun 40.8 | SL 0.20: sun 0.249 self-consistent 0.251 U-5.5 0.294 night 0.127 | k=1 0.357 | k=2 0.475 | k=4 0.699 | SL 0.45: sun 0.560 self-consistent 0.573 U-5.5 0.661 night 0.286 | k=1 0.714 | k=2 0.855 | k=4 1.059 | dT(a=.95,20%) 1.219
+Seville 3 m wind   U_sun 37.5 | SL 0.20: sun 0.275 self-consistent 0.278 U-5.5 0.328 night 0.137 | k=1 0.395 | k=2 0.525 | k=4 0.772 | SL 0.45: sun 0.619 self-consistent 0.634 U-5.5 0.738 night 0.308 | k=1 0.789 | k=2 0.944 | k=4 1.170 | dT(a=.95,20%) 1.317
+k = 1: max difference in emissivity over 0-0.45 = 0.031, over 0-1 = 0.031
+k = 2: max difference in emissivity over 0-0.45 = 0.059, over 0-1 = 0.059
+k = 4: max difference in emissivity over 0-0.45 = 0.104, over 0-1 = 0.104
+
+============================================================================================
+6. NET ZERO CROSSING OF THE TEMPERATURE RISE (20 % loss)
+============================================================================================
+Riyadh 10 m wind eps_h 0.55: 0.604; 10 m wind eps_h 0.64: 0.626; 10 m wind eps_h 0.75: 0.654; k=1: 0.599; k=4: 0.512; 3 m wind eps_h 0.55: 0.600; 3 m wind eps_h 0.64: 0.624; 3 m wind eps_h 0.75: 0.653; k=1: 0.596; k=4: 0.505
+Jodhpur 10 m wind eps_h 0.55: 0.598; 10 m wind eps_h 0.64: 0.622; 10 m wind eps_h 0.75: 0.652; k=1: 0.593; k=4: 0.500; 3 m wind eps_h 0.55: 0.595; 3 m wind eps_h 0.64: 0.620; 3 m wind eps_h 0.75: 0.651; k=1: 0.590; k=4: 0.494
+Dhaka 10 m wind eps_h 0.55: 0.586; 10 m wind eps_h 0.64: 0.614; 10 m wind eps_h 0.75: 0.647; k=1: 0.581; k=4: 0.476; 3 m wind eps_h 0.55: 0.583; 3 m wind eps_h 0.64: 0.612; 3 m wind eps_h 0.75: 0.646; k=1: 0.578; k=4: 0.470
+Seville 10 m wind eps_h 0.55: 0.599; 10 m wind eps_h 0.64: 0.623; 10 m wind eps_h 0.75: 0.653; k=1: 0.594; k=4: 0.503; 3 m wind eps_h 0.55: 0.597; 3 m wind eps_h 0.64: 0.621; 3 m wind eps_h 0.75: 0.652; k=1: 0.592; k=4: 0.497
+
+============================================================================================
+7. ARRAY-TO-ARRAY VARIATION
+============================================================================================
+Riyadh uniform 10 m        opt  26 d  blind  25 d  band 24-27  NPV    622.1  loss 0.0262 USD/kW  penalty 0.0042 %
+Riyadh halves 0.5/1.5 10 m opt  26 d  blind  25 d  band 24-27  NPV    622.0  loss 0.0214 USD/kW  penalty 0.0034 %
+Riyadh quarters 0.4-1.6 10 m opt  26 d  blind  25 d  band 24-27  NPV    622.0  loss 0.0223 USD/kW  penalty 0.0036 %
+Dhaka uniform 10 m         opt  46 d  blind  46 d  band 43-49  NPV    289.7  loss 0.0000 USD/kW  penalty 0.0000 %
+Dhaka halves 0.5/1.5 10 m  opt  46 d  blind  46 d  band 43-49  NPV    289.7  loss 0.0000 USD/kW  penalty 0.0000 %
+Dhaka quarters 0.4-1.6 10 m opt  46 d  blind  46 d  band 43-49  NPV    289.7  loss 0.0000 USD/kW  penalty 0.0000 %
+Riyadh uniform 3 m         opt  26 d  blind  25 d  band 24-27  NPV    614.7  loss 0.0536 USD/kW  penalty 0.0087 %
+Riyadh halves 0.5/1.5 3 m  opt  26 d  blind  25 d  band 24-27  NPV    614.7  loss 0.0484 USD/kW  penalty 0.0079 %
+Riyadh quarters 0.4-1.6 3 m  opt  26 d  blind  25 d  band 24-27  NPV    614.7  loss 0.0494 USD/kW  penalty 0.0080 %
+Dhaka uniform 3 m          opt  46 d  blind  46 d  band 43-49  NPV    285.9  loss 0.0000 USD/kW  penalty 0.0000 %
+Dhaka halves 0.5/1.5 3 m   opt  46 d  blind  46 d  band 43-49  NPV    285.9  loss 0.0000 USD/kW  penalty 0.0000 %
+Dhaka quarters 0.4-1.6 3 m  opt  46 d  blind  46 d  band 43-49  NPV    285.9  loss 0.0000 USD/kW  penalty 0.0000 %
+
+============================================================================================
+8. NPV STEP BETWEEN ADJACENT INTERVALS AT THE OPTIMUM (% of NPV)
+============================================================================================
+Riyadh 26 ['5.7e-02', '4.2e-03', '3.9e-02', '1.2e-01']
+Jodhpur 36 ['3.7e-02', '8.5e-03', '1.0e-02', '3.7e-02']
+Dhaka 46 ['2.9e-02', '5.8e-03', '1.1e-02', '3.7e-02']
+Seville 65 ['3.6e-03', '2.6e-04', '2.7e-03', '8.2e-03']
+
+============================================================================================
+9. ABSORPTANCE FROM COUPON R AND T
+============================================================================================
+   round trip error 8.0e-16
+   R_s = 0.14, T_s/T_c = 0.8: r_d 0.089 t_d 0.794 a = 0.57
+   R_s = 0.14, T_s/T_c = 0.6: r_d 0.111 t_d 0.595 a = 0.73
+   a = 0.3: ignoring the glass -0.004; single pass 0.335
+   a = 0.69: ignoring the glass 0.421; single pass 0.749
+   a = 0.95: ignoring the glass 0.693; single pass 1.014
+   u = 0.005, SL = 0.1: standard uncertainty of a = 0.076 (a = 0.30), 0.065 (a = 0.69)
+   u = 0.005, SL = 0.2: standard uncertainty of a = 0.036 (a = 0.30), 0.030 (a = 0.69)
+   u = 0.005, SL = 0.4: standard uncertainty of a = 0.017 (a = 0.30), 0.014 (a = 0.69)
+   u = 0.01, SL = 0.1: standard uncertainty of a = 0.160 (a = 0.30), 0.135 (a = 0.69)
+   u = 0.01, SL = 0.2: standard uncertainty of a = 0.073 (a = 0.30), 0.061 (a = 0.69)
+   u = 0.01, SL = 0.4: standard uncertainty of a = 0.033 (a = 0.30), 0.027 (a = 0.69)
+
+============================================================================================
+10. INFRARED READING ERROR RELATIVE TO CLEAN (K), T = 55 C
+============================================================================================
+   ambient surround   setting 0.85: relative -1.31 -2.16 -2.96   absolute +1.04 -0.26 -1.12 -1.92
+   ambient surround   setting 0.89: relative -1.26 -2.09 -2.85   absolute +0.00 -1.26 -2.09 -2.85
+   ambient surround   setting 0.95: relative -1.19 -1.98 -2.71   absolute -1.42 -2.61 -3.40 -4.12
+   ambient surround   setting 1.00: relative -1.15 -1.90 -2.60   absolute -2.48 -3.63 -4.38 -5.08
+   tilted module      setting 0.85: relative -2.07 -3.43 -4.71   absolute +1.65 -0.42 -1.78 -3.06
+   tilted module      setting 0.89: relative -2.00 -3.32 -4.56   absolute +0.00 -2.00 -3.32 -4.56
+   tilted module      setting 0.95: relative -1.92 -3.18 -4.36   absolute -2.25 -4.17 -5.43 -6.61
+   tilted module      setting 1.00: relative -1.85 -3.07 -4.20   absolute -3.96 -5.80 -7.02 -8.16
+   sky -30 K          setting 0.85: relative -2.49 -4.14 -5.69   absolute +1.99 -0.50 -2.15 -3.70
+   sky -30 K          setting 0.89: relative -2.42 -4.03 -5.53   absolute +0.00 -2.42 -4.03 -5.53
+   sky -30 K          setting 0.95: relative -2.33 -3.87 -5.31   absolute -2.73 -5.05 -6.59 -8.04
+   sky -30 K          setting 1.00: relative -2.25 -3.74 -5.14   absolute -4.80 -7.05 -8.54 -9.93
+
+============================================================================================
+11. LCOE AGAINST NPV, IMPOSED TEMPERATURE RISE PROPORTIONAL TO OPTICAL LOSS
+============================================================================================
+Riyadh    1.5 K: LCOE 32>32 d 0.0000 %  NPV 25>24 d 0.0046 % | 5.0 K: LCOE 31>29 d 0.0244 %  NPV 24>23 d 0.0481 %
+Jodhpur   1.5 K: LCOE 44>43 d 0.0021 %  NPV 35>34 d 0.0089 % | 5.0 K: LCOE 42>40 d 0.0132 %  NPV 34>32 d 0.0666 %
+Dhaka     1.5 K: LCOE 52>51 d 0.0008 %  NPV 45>44 d 0.0001 % | 5.0 K: LCOE 51>48 d 0.0248 %  NPV 44>41 d 0.0760 %
+Seville   1.5 K: LCOE 80>78 d 0.0018 %  NPV 62>61 d 0.0033 % | 5.0 K: LCOE 77>73 d 0.0112 %  NPV 60>56 d 0.0280 %

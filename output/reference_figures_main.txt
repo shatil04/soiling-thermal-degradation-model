@@ -1,0 +1,7 @@
+  Fig2_breakeven.png / .pdf
+  Fig3_signmap.png / .pdf
+  Fig5_correction.png / .pdf
+  Fig6_plateau.png / .pdf
+  Fig7_sensitivity.png / .pdf
+
+All figures written.

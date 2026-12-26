@@ -1,0 +1,32 @@
+==============================================================================
+1. SEASONAL DECOMPOSITION - ratio of highest to lowest monthly mean dT
+   (20 % optical loss, a = 0.95)
+==============================================================================
+site       both vary  wind fixed  irr. fixed  U max/min  G max/min
+Riyadh          1.42        1.17        1.32       1.38       1.17
+Jodhpur         2.14        1.55        1.69       1.66       1.66
+Dhaka           2.42        1.59        1.57       1.53       1.76
+Seville         1.49        1.25        1.27       1.25       1.27
+
+==============================================================================
+2. WIND-SPEED HEIGHT CORRECTION, 10 m -> 3 m
+==============================================================================
+   neutral log profile (z0 = 0.03 m): factor 0.793
+   power law (exponent 0.14):        factor 0.845
+   applying the more severe factor, 0.79:
+site       U_sun 10 m  U_sun 3 m   dT 10 m   dT 3 m   change
+Riyadh           52.0       46.4     1.03K    1.15K   +11.2%
+Jodhpur          46.7       42.2     1.08K    1.18K    +9.7%
+Dhaka            40.0       36.9     1.09K    1.17K    +7.6%
+Seville          40.8       37.5     1.22K    1.32K    +8.0%
+
+==============================================================================
+3. MAXIMUM-POWER REDUCTION AS A PROXY FOR OPTICAL LOSS
+   dP/P = SL - gamma*dT, so the bias is -gamma*dT
+==============================================================================
+   indoor rig, still air (U = 11.6 W/m2K):
+      reflective, a = 0.30: dT = -3.7 K, bias = 1.5 percentage points
+      near-black, a = 0.95: dT = +6.4 K, bias = 2.6 percentage points
+   outdoor, 2 m/s (U = 38.7 W/m2K):
+      reflective, a = 0.30: dT = -1.5 K, bias = 0.6 percentage points
+      near-black, a = 0.95: dT = +1.5 K, bias = 0.6 percentage points
